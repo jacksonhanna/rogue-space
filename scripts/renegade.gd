@@ -9,8 +9,11 @@ var selected_weapon_index = 0
 var selected_weapon: Node
 @export var current_state: STATE
 
+var health: Node
+
 func _ready():
 	selected_weapon = $Weapons.get_children()[selected_weapon_index]
+	health = find_child("Health")
 
 func _physics_process(delta):
 	

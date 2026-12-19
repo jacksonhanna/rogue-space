@@ -8,9 +8,11 @@ size = Vector2(2, 2)
 [node name="CarbineRound" type="Node2D" unique_id=775713228]
 script = ExtResource("1_yymj6")
 damage = 20
-speed = 800
+speed = 1700
 
 [node name="Area2D" type="Area2D" parent="." unique_id=1909444039]
+collision_layer = 0
+collision_mask = 2
 
 [node name="ColorRect" type="ColorRect" parent="Area2D" unique_id=713843584]
 anchors_preset = 8
