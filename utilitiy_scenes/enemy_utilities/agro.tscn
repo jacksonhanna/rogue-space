@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://cr7k1ws0jsccq"]
+
+[ext_resource type="Script" uid="uid://dsll7h300vybi" path="res://agro.gd" id="1_hu236"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_htlxk"]
+
+[node name="Agro" type="Area2D" unique_id=312837749]
+script = ExtResource("1_hu236")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1194352005]
+shape = SubResource("CircleShape2D_htlxk")

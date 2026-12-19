@@ -73,6 +73,11 @@ interact={
 ]
 }
 
+[layer_names]
+
+2d_physics/layer_1="Environment"
+2d_physics/layer_2="Entities"
+
 [physics]
 
 3d/physics_engine="Jolt Physics"
